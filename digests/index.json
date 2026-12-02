@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "last_updated": "2026-12-01T06:01:39Z",
-    "total_articles": 13509,
-    "total_days": 196
+    "last_updated": "2026-12-02T06:01:08Z",
+    "total_articles": 13594,
+    "total_days": 197
   },
   "articles": [
     {
@@ -193577,57 +193577,1234 @@
         "nigeria"
       ],
       "duplicate_of": null
+    },
+    {
+      "id": "96e28b43fbc4",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "summary": "Article URL: https://www.requesty.ai/blog/claude-5-minute-prompt-cache\nComments URL: https://news.ycombinator.com/item?id=50717029\nPoints: 365\n# Comments: 165",
+      "source": "Hacker News",
+      "angle": "Feed into your PhD research or integrate into self-hosted AI infra.",
+      "score": 12,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "24ea018d6ac0",
+      "title": "Dangote Refinery lists 5.33 billion shares on NGX valued at N2.798 trillion",
+      "url": "https://nairametrics.com/2026/12/01/dangote-refinery-lists-5-33-billion-shares-on-ngx-valued-at-n2-798-trillion/",
+      "summary": "Dangote Petroleum Refinery and Petrochemicals FZE listed 5.33 billion ordinary shares on the Nigerian Exchange (NGX) on Tuesday, December 1, 2026, valued at approximately N2.798 trillion. Speaking at ",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 12,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "30fbbbed6c9e",
+      "title": "FG disowns University of America, warns Nigerians against unapproved operations",
+      "url": "https://nairametrics.com/2026/12/02/fg-disowns-university-of-america-warns-nigerians-against-unapproved-operations/",
+      "summary": "The Federal Ministry of Education has disowned the University of America, Curaçao, warning Nigerians against seeking admission into the institution or relying on qualifications issued through its purp",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 12,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "7a669badcf6e",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomo",
+      "source": "TechCrunch",
+      "angle": "Feed into your PhD research or integrate into self-hosted AI infra.",
+      "score": 12,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "284a9b4b0639",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.\nThe post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blo",
+      "source": "GitHub Blog",
+      "angle": "Feed into your PhD research or integrate into self-hosted AI infra.",
+      "score": 11,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "16d50d075dff",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata,",
+      "source": "GitHub Blog",
+      "angle": "Apply to Node.js analytics platforms or data transformation across 7 subsidiaries.",
+      "score": 11,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "00dc2319e168",
+      "title": "AI data startup Eon raises $250M at $7B valuation",
+      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+      "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+      "source": "TechCrunch",
+      "angle": "Apply to Node.js analytics platforms or data transformation across 7 subsidiaries.",
+      "score": 10,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "dadd7848be30",
+      "title": "NGX starts December in the red as banking stocks erase N357 billion",
+      "url": "https://nairametrics.com/2026/12/02/ngx-starts-december-in-the-red-as-banking-stocks-erase-n357-billion/",
+      "summary": "The Nigerian Exchange (NGX) opened the month of December on a bearish note, with equity investors losing N357.46 billion in market capitalisation as profit-taking dragged key stock benchmarks lower.\nT",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 10,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "866d96b540c5",
+      "title": "AXA Mansard emerges most outstanding insurance brand at Brandcom Awards - Daily Trust",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV01xMGt4V01aVWxFaXNwN2Q0SVFmbnpBcmFmcVZOOFVoa2JkazFGdlNqNVF2OVFvUmFJM0psekFpUjlmb1I2S1Njb25kWV9uQlBKcnlaUFJMV1ZSMER1dXlWWW1Vbjk2MnpEbkFFZWNPdmtSRk9lck5oS2F1eHNWUmtOblpmQjRfTXhNcWJfM0w1dkRBb0ZfVWlzQQ?oc=5",
+      "summary": "AXA Mansard emerges most outstanding insurance brand at Brandcom Awards  Daily Trust",
+      "source": "AXA Mansard",
+      "angle": "AXA Group AI win — identify parallel adaptation path for AXA Mansard Nigeria.",
+      "score": 9,
+      "date": "2026-12-02",
+      "tags": [
+        "axa"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "b57932a278f8",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "source": "TechCrunch",
+      "angle": "Apply to Node.js analytics platforms or data transformation across 7 subsidiaries.",
+      "score": 9,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "392f2b9412fa",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/\nComments URL: https://news.ycombinator.com/item?id=50717614\nPoints: 215\n# Comments: 61",
+      "source": "Hacker News",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 9,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "7adebc88d470",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "summary": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\nComments URL: https://news.ycombinator.com/item?id=50724017\nPoints: 77\n# Comments: 47",
+      "source": "Hacker News",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 9,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "46d5f5cc0c52",
+      "title": "How we sped up product research 4x with our own n8n agent",
+      "url": "https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent/",
+      "summary": "n8n’s Rob Squires explains how he built “Darwin”, to turn our scattered customer insights into a shared research brain",
+      "source": "n8n Blog",
+      "angle": "Enhance enterprise n8n flows or add to PORA AI Automation curriculum.",
+      "score": 9,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "d7bc358fc0e5",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "source": "TechCrunch",
+      "angle": "Apply to Node.js analytics platforms or data transformation across 7 subsidiaries.",
+      "score": 9,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "cce30054943a",
+      "title": "TaiwanICDF’s International Higher Education (Undergraduate, Graduate and PhD) Scholarship Program 2027 for study in Taiwan (Fully Funded)",
+      "url": "https://www.opportunitiesforafricans.com/taiwanicdfs-international-higher-education-undergraduate-graduate-and-phd-scholarship-program-2027/",
+      "summary": "Application Deadline: March 15, 2027 Applications are now open for the 2027 TaiwanICDF’s International Higher Education Scholarships. The TaiwanICDF collaborates with leading universities in Taiwan to",
+      "source": "Opps4Africans",
+      "angle": "Fresh opportunity for you or PORA Academy — check eligibility.",
+      "score": 9,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria",
+        "opportunity",
+        "deadline"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "fd232a5c1159",
+      "title": "The Sundry Foods Restaurant Management Trainee Program 2026 for young Nigerian graduates.",
+      "url": "https://www.opportunitiesforafricans.com/the-sundry-foods-restaurant-management-trainee-program-2026-for-young-nigerian-graduates/",
+      "summary": "Application Deadline: December 31st, 2026 Applications are now open for the 2026 Sundry Foods Restaurant Management Trainee Program. The Restaurant Management Trainee is responsible for assisting the ",
+      "source": "Opps4Africans",
+      "angle": "General opportunity — review if relevant to your network.",
+      "score": 9,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria",
+        "deadline"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "6746c4b75a2d",
+      "title": "Chowdeck secures fresh $21 million Series B funding to expand across Africa",
+      "url": "https://technext24.com/news/chowdeck-secures-21-million-series-b/",
+      "summary": "Chowdeck, the Nigerian delivery startup, has successfully secured $21 million in Series B funding. This investment will help…",
+      "source": "Technext",
+      "angle": "Nigerian ecosystem pulse — relevant for enterprise consulting and PORA positioning.",
+      "score": 8,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria",
+        "opportunity"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "8b03c9fec061",
+      "title": "Build once, run on any agent: A practical guide to agent skills",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+      "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them.\nThe post Build once, run",
+      "source": "GitHub Blog",
+      "angle": "Feed into your PhD research or integrate into self-hosted AI infra.",
+      "score": 7,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "dedcf6bc3638",
+      "title": "GitHub availability report: October 2026",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+      "summary": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services.\nThe post GitHub availability report: October 2026 appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 7,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "deb819ea0dda",
+      "title": "Plateau proposes N708.63 billion 2027 budget, allocates 53.6% to capital expenditure",
+      "url": "https://nairametrics.com/2026/12/01/plateau-proposes-n708-63-billion-2027-budget-allocates-53-6-to-capital-expenditure/",
+      "summary": "The Plateau State Government has proposed a N708.63 billion budget for the 2027 fiscal year, allocating 53.63% to capital projects and 46.37% to recurrent expenditure.\nThe post Plateau proposes N708.6",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 7,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "063d25c6934c",
+      "title": "Repository Is Maintained by the New Official Heretic Community",
+      "url": "https://github.com/Vinay-Umrethe/heretic",
+      "summary": "Article URL: https://github.com/Vinay-Umrethe/heretic\nComments URL: https://news.ycombinator.com/item?id=50724245\nPoints: 89\n# Comments: 10",
+      "source": "Hacker News",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 7,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "26920d4ecfc1",
+      "title": "ATProto's private data protocol is now in beta",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "summary": "Article URL: https://atproto.com/blog/the-spaces-public-beta-is-now-live\nComments URL: https://news.ycombinator.com/item?id=50719485\nPoints: 284\n# Comments: 124",
+      "source": "Hacker News",
+      "angle": "Apply to Node.js analytics platforms or data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "dc03962e8578",
+      "title": "Africa records weakest air cargo performance in October as jet fuel hits 13-year high",
+      "url": "https://nairametrics.com/2026/12/01/africa-records-weakest-air-cargo-performance-in-october-as-jet-fuel-hits-13-year-high/",
+      "summary": "Africa recorded the weakest air cargo performance among global regions in October 2026, with demand declining by 3.4% year-on-year, even as global air cargo demand increased by 4.6%, according to the ",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "1ce71006dae4",
+      "title": "African airlines record 6.5% international passenger growth in October",
+      "url": "https://nairametrics.com/2026/12/01/african-airlines-record-6-5-international-passenger-growth-in-october/",
+      "summary": "African airlines recorded a 6.5% year-on-year increase in international passenger demand in October 2026, making the region the second-fastest-growing international aviation market after Latin America",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "2870c4b64a43",
+      "title": "After 3 months of silence, T2mobile (9mobile) loses 44,000 subscribers in October 2026",
+      "url": "https://technext24.com/news/t2mobile-loses-44000-subscribers-in-october/",
+      "summary": "Telecom operator T2mobile (9mobile) lost nearly 44,000 telecom users in October 2026, the latest industry data from the…",
+      "source": "Technext",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "11b33847a1b6",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "summary": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-...https://huggingface.co/Amazon-FMR/Ergo, https://huggingface.co/collections/Amazon-FMR/amazon-ergo\n\nComments URL: https://news.ycombinator",
+      "source": "Hacker News",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "831452873ad4",
+      "title": "Banks’ lending to private sector hits N84.83 trillion as credit grows 14%",
+      "url": "https://nairametrics.com/2026/12/01/banks-lending-to-private-sector-hits-n84-83-trillion-as-credit-grows-14/",
+      "summary": "Credit to Nigeria’s private sector rose to N84.83 trillion in October 2026, representing a 14% increase from N74.41 trillion recorded in the corresponding period of 2025.\nThe post Banks’ lending to pr",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "403b930243fc",
+      "title": "Best-performing Nigerian stocks in November: Honeywell Flour Mills leads gainers",
+      "url": "https://nairametrics.com/2026/12/01/best-performing-nigerian-stocks-in-november-honeywell-flour-mills-leads-gainers/",
+      "summary": "Nigerian equities ended November 2026 lower, with the benchmark NGX All-Share Index declining 3.46% to 245,496.06 points from 254,299.49 points at the end of October.\nThe post Best-performing Nigerian",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "4f01a4b9fca8",
+      "title": "CPPE projects 5.5% Q4 growth, warns of risks ahead of 2027 elections",
+      "url": "https://nairametrics.com/2026/12/02/cppe-projects-5-5-q4-growth-warns-of-risks-ahead-of-2027-elections/",
+      "summary": "The Centre for the Promotion of Private Enterprise (CPPE) has projected that Nigeria’s economy will grow by between 5% and 5.5% in the fourth quarter of 2026, bringing full-year growth to an estimated",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "0af8dbcc83b0",
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "summary": "Article URL: https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/\nComments URL: https://news.ycombinator.com/item?id=50723511\nPoints: 169\n# Comments: 121",
+      "source": "Hacker News",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "4e07d753b259",
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "summary": "Article URL: https://caveman.so/news/introducing-caveling-2-mini\nComments URL: https://news.ycombinator.com/item?id=50721160\nPoints: 110\n# Comments: 14",
+      "source": "Hacker News",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "253ea59ad5f7",
+      "title": "Coronation Insurance delists from NGX, begins N2.88-per-share payout",
+      "url": "https://nairametrics.com/2026/12/01/coronation-insurance-delists-from-ngx-begins-n2-88-per-share-payout/",
+      "summary": "Coronation Insurance Plc has completed its delisting from the Nigerian Exchange (NGX) and commenced payments of N2.88 per share to eligible shareholders under a Scheme of Arrangement.\nThe post Coronat",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "b8bde6b1d40a",
+      "title": "Dangote Refinery shares surge 19.8% to close first trading day at N629",
+      "url": "https://nairametrics.com/2026/12/01/dangote-refinery-shares-surge-19-8-to-close-first-trading-day-at-n629/",
+      "summary": "Shares of Dangote Refinery surged nearly 20% on their first day of trading on the Nigerian Exchange (NGX), closing at N629 per share.\nThe post Dangote Refinery shares surge 19.8% to close first tradin",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "6c617e92712e",
+      "title": "Drivers urge Bolt and inDrive to replace commissions with subscription model",
+      "url": "https://technext24.com/news/indrive-bolt-drivers-subscription-commission/",
+      "summary": "E-hailing drivers operating on the Bolt and inDrive platforms are mulling a possible switch from paying commissions to…",
+      "source": "Technext",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria",
+        "ai"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "8df38c25371d",
+      "title": "FG introduces spousal residence permit for foreign nationals married to Nigerians",
+      "url": "https://nairametrics.com/2026/12/01/fg-introduces-spousal-residence-permit-for-foreign-nationals-married-to-nigerians/",
+      "summary": "The Federal Government has introduced a Spousal Residence Permit for foreign nationals married to Nigerians, creating a dedicated residency pathway for eligible spouses.\nThe post FG introduces spousal",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "324e0e1ca0dc",
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "source": "TechCrunch",
+      "angle": "Apply to Node.js analytics platforms or data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "36a3bdd0d52b",
+      "title": "INEC approves AI governance framework ahead of 2027 polls, removes 2.4m invalid voter records",
+      "url": "https://technext24.com/news/inec-ai-governance-framework-2027-polls/",
+      "summary": "The Independent National Electoral Commission (INEC) has approved an Artificial Intelligence (AI) Governance Framework to guide its use…",
+      "source": "Technext",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria",
+        "ai"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "8b41b92b386f",
+      "title": "Kenyan investors secure $65.4 million stake in Dangote Refinery",
+      "url": "https://nairametrics.com/2026/12/01/kenyan-investors-secure-65-4-million-stake-in-dangote-refinery/",
+      "summary": "Kenyan investors have acquired a $65.4 million stake in Nigeria's Dangote Petroleum Refinery and Petrochemicals (DPRP) through an allocation of 157,783,940 Global Depositary Receipts (GDRs).\nThe post ",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "26f896f14237",
+      "title": "Lagos to introduce state driver’s licence before end of 2026",
+      "url": "https://nairametrics.com/2026/12/01/lagos-to-introduce-state-drivers-licence-before-end-of-2026/",
+      "summary": "Lagos State plans to introduce its own driver's licence before the end of 2026, in a move aimed at making the document easier for residents to access.\nThe post Lagos to introduce state driver’s licenc",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "5eb3fadf8f9c",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "summary": "https://x.com/drmichaellevin/status/2097681695856058801https://www.mdpi.com/2409-9287/11/5/161\n\nComments URL: https://news.ycombinator.com/item?id=50718594\nPoints: 153\n# Comments: 85",
+      "source": "Hacker News",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "fcaa6651bed1",
+      "title": "Nigerians use record 1.81 million terabytes of data in October as broadband penetration hits 60%",
+      "url": "https://technext24.com/news/nigerians-use-1-81-m-terabytes-of-data-oct/",
+      "summary": "Nigerian internet users consumed 1.81 million terabytes of data in October 2026, the highest monthly figure since counts…",
+      "source": "Technext",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "907872fb2e15",
+      "title": "Nigeria’s 4.99% GDP Growth: Oyedele says living standards must now improve",
+      "url": "https://nairametrics.com/2026/12/01/nigerias-4-99-gdp-growth-oyedele-says-living-standards-must-now-improve/",
+      "summary": "Nigeria’s Minister of Finance and Coordinating Minister for the Economy, Taiwo Oyedele, said economic growth alone does not necessarily translate into improved living standards, stressing that progres",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "c323f0759a62",
+      "title": "Oyedele launches JRB-Police collaboration to end illegal tax roadblocks, sets 90-day target",
+      "url": "https://nairametrics.com/2026/12/01/oyedele-launches-jrb-police-collaboration-to-end-illegal-tax-roadblocks-sets-90-day-target/",
+      "summary": "The Minister of Finance and Coordinating Minister of the Economy, Taiwo Oyedele, has flagged off the Joint Revenue Board–Nigeria Police Force collaboration to eradicate illegal roadblocks and unauthor",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "6327795f5535",
+      "title": "SaltSpring secures NCCC No-Objection Letter for gas-flaring reduction in three Niger Delta fields",
+      "url": "https://nairametrics.com/2026/12/02/saltspring-secures-nccc-no-objection-letter-for-gas-flaring-reduction-in-three-niger-delta-fields/",
+      "summary": "SaltSpring Energy Nigeria Limited has secured a No-Objection Letter from the National Council on Climate Change (NCCC) for its proposed gas-flaring reduction project across three fields in the eastern",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "e088bd3d6b8c",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "source": "TechCrunch",
+      "angle": "Apply to Node.js analytics platforms or data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "f21ae844ea56",
+      "title": "Top 10 fastest-growing sectors in Nigeria in Q3 2026",
+      "url": "https://nairametrics.com/2026/12/01/top-10-fastest-growing-sectors-in-nigeria-in-q3-2026/",
+      "summary": "Nigeria’s economy once again grew by 4.99% year-on-year in Q3 2026, faster than in Q2 2026, its strongest quarterly performance since Q2 2021, when growth stood at 5.01%.\nThe post Top 10 fastest-growi",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "48774667be9f",
+      "title": "Top 10 richest people in the world as of December 2026",
+      "url": "https://nairametrics.com/2026/12/01/top-10-richest-people-in-the-world-as-of-december-2026/",
+      "summary": "The world’s 10 richest people had a combined net worth of $2.8 trillion as of December 1, 2026, with Tesla and SpaceX chief executive Elon Musk retaining his position at the top of the global wealth r",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "a06dcbdaf950",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "summary": "Article URL: https://astral.sh/blog/ty-1.0\nComments URL: https://news.ycombinator.com/item?id=50717444\nPoints: 525\n# Comments: 123",
+      "source": "Hacker News",
+      "angle": "Apply to Node.js analytics platforms or data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "d65ef66a4007",
+      "title": "Warren Buffett, billionaire investor, dies at 96, leaving $1 trillion legacy",
+      "url": "https://nairametrics.com/2026/12/02/warren-buffett-billionaire-investor-dies-at-96-leaving-1-trillion-legacy/",
+      "summary": "Legendary American investor and one of the world’s richest men, Warren Buffett, has died at the age of 96.\nThe post Warren Buffett, billionaire investor, dies at 96, leaving $1 trillion legacy appeare",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "869e868360cb",
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "summary": "Article URL: https://spectrum.ieee.org/sram-memory-z2ram\nComments URL: https://news.ycombinator.com/item?id=50720630\nPoints: 99\n# Comments: 30",
+      "source": "Hacker News",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 6,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "f4e9e0468be4",
+      "title": "Building the Agent Host Protocol for sessions that continue across devices",
+      "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+      "summary": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud.\nThe post Building the Agent Host Protocol for sessions that conti",
+      "source": "GitHub Blog",
+      "angle": "Feed into your PhD research or integrate into self-hosted AI infra.",
+      "score": 5,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "30a6f485b27c",
+      "title": "How to choose the next safe step in application modernization",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill.\nThe post How to choose the next safe step in application moderniz",
+      "source": "GitHub Blog",
+      "angle": "Feed into your PhD research or integrate into self-hosted AI infra.",
+      "score": 5,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "65e0f35dadec",
+      "title": "Maintainers don’t need more AI bug reports. They need fixes.",
+      "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+      "summary": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have a",
+      "source": "GitHub Blog",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 5,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "0f9aefb47de2",
+      "title": "The best things in open source are built together",
+      "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+      "summary": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion.\nThe post The best things in open source are built together appeared first on ",
+      "source": "GitHub Blog",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 5,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "c5a0dde11ab2",
+      "title": "Art of play in the age of AI",
+      "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers.\nThe post Art of play in the age of AI",
+      "source": "GitHub Blog",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 4,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "c660ac8c6a2d",
+      "title": "How Nigeria’s new tax rules affect startups, stablecoins and foreign tech platforms",
+      "url": "https://technext24.com/reviews/nigeria-tax-rules-startups-foreign-tech/",
+      "summary": "Nigeria will begin taxing foreign digital platforms that earn heavily from Nigerian users, while cutting withholding tax costs…",
+      "source": "Technext",
+      "angle": "Nigerian ecosystem pulse — relevant for enterprise consulting and PORA positioning.",
+      "score": 4,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "f260bfe70a61",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset ami",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 4,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "d9b534db06cd",
+      "title": "Introducing Self-healing workflows",
+      "url": "https://blog.n8n.io/introducing-self-healing-workflows/",
+      "summary": "If you run workflows in production, you know how this goes. An error notification lands, or someone asks why the CRM hasn’t updated since Tuesday. Then the routine starts: find the execution, read the",
+      "source": "n8n Blog",
+      "angle": "Enhance enterprise n8n flows or add to PORA AI Automation curriculum.",
+      "score": 4,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "1b2e1e2518da",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+      "source": "TechCrunch",
+      "angle": "Directly relevant to your Nigerian tech ecosystem work.",
+      "score": 4,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "0b3d7dbd4080",
+      "title": "The Aspire Coronation Trust Foundation 2027 Grants cycle for nonprofits and social enterprises in Africa",
+      "url": "https://www.opportunitiesforafricans.com/aspire-coronation-trust-foundation-2027-grants-cycle-for-nonprofits-and-social-enterprises-in-africa/",
+      "summary": "Application Deadline: 18 December 2026, 11:59 PM WAT Applications are now open for the Aspire Coronation Trust Foundation 2027 Grants cycle. Are you a registered nonprofit organisation, social enterpr",
+      "source": "Opps4Africans",
+      "angle": "Fresh opportunity for you or PORA Academy — check eligibility.",
+      "score": 4,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria",
+        "opportunity",
+        "deadline"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "e378628fb0a9",
+      "title": "The UNESCO-Equatorial Guinea Fellowship Programme 2027 for Young Women Scientists in Africa.",
+      "url": "https://www.opportunitiesforafricans.com/the-unesco-equatorial-guinea-fellowship-programme-2027-for-young-women-scientists-in-africa/",
+      "summary": "Application Deadline: 15 March 2027 Applications are now open for the 2027 UNESCO-Equatorial Guinea Fellowship Programme. The Young African Women Scientists Programme, established in 2024 by UNESCO’s ",
+      "source": "Opps4Africans",
+      "angle": "Fresh opportunity for you or PORA Academy — check eligibility.",
+      "score": 4,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria",
+        "opportunity",
+        "deadline"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "b9a6f0eb2aca",
+      "title": "The United Nations Economic Commission for Africa (UNECA) Senior Fellowship Programme 2026 for African Professionals (Fully Funded plus USD 8,000 monthly stipend)",
+      "url": "https://www.opportunitiesforafricans.com/the-united-nations-economic-commission-for-africa-uneca-senior-fellowship-programme-2026/",
+      "summary": "Application Deadline: 9 December 2026 at 11:59 p.m. Addis Ababa time Applications are now open for the 2026 UNECA Senior Fellowship Programme. As a foremost knowledge policy institution in Africa,…\nTh",
+      "source": "Opps4Africans",
+      "angle": "Fresh opportunity for you or PORA Academy — check eligibility.",
+      "score": 4,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria",
+        "opportunity",
+        "deadline"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "fda74cebc5dc",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "source": "TechCrunch",
+      "angle": "Apply to Node.js analytics platforms or data transformation across 7 subsidiaries.",
+      "score": 4,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "9a09aa0ecabe",
+      "title": "TinyGo 0.45.0 Released",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "summary": "Article URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0\nComments URL: https://news.ycombinator.com/item?id=50724771\nPoints: 41\n# Comments: 4",
+      "source": "Hacker News",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 4,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "55806ece317f",
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "summary": "https://2k.com/games/borderlands/news/borderlands-science/\n\nComments URL: https://news.ycombinator.com/item?id=50720734\nPoints: 207\n# Comments: 72",
+      "source": "Hacker News",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "25a87387ab55",
+      "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+      "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
+      "summary": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "a0408ba964a0",
+      "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+      "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+      "summary": "Canada is the latest country grappling with a spate of AI-driven cyberattacks in recent weeks.",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "c6b86bbd8e81",
+      "title": "Cognitive Surrender – Addyosmani.com",
+      "url": "https://addyosmani.com/blog/cognitive-surrender/",
+      "summary": "Article URL: https://addyosmani.com/blog/cognitive-surrender/\nComments URL: https://news.ycombinator.com/item?id=50724820\nPoints: 19\n# Comments: 7",
+      "source": "Hacker News",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "5e3e13a8cdf2",
+      "title": "Dangote eyes US listing for refinery within 3 years of Nigerian IPO",
+      "url": "https://technext24.com/news/dangote-eyes-us-listing-for-refinery/",
+      "summary": "Aliko Dangote is setting his sights beyond Nigeria’s stock market as his refinery gears up to start trading…",
+      "source": "Technext",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 3,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "4edaedab4b90",
+      "title": "Disney+ and Hulu officially merge into one streaming app",
+      "url": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
+      "summary": "In concrete terms, the announcement means all Hulu content will automatically be available through Disney+, the company's primary streaming service.",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "759970fb3d6c",
+      "title": "Finding your ISP router's credentials",
+      "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "summary": "Article URL: https://xetera.dev/article/finding-your-isp-routers-credentials\nComments URL: https://news.ycombinator.com/item?id=50723105\nPoints: 48\n# Comments: 22",
+      "source": "Hacker News",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "308b16f87784",
+      "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+      "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+      "summary": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "f7c8056b8b04",
+      "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+      "url": "https://www.microcontroland.org/en/projet.html",
+      "summary": "Article URL: https://www.microcontroland.org/en/projet.html\nComments URL: https://news.ycombinator.com/item?id=50721509\nPoints: 23\n# Comments: 2",
+      "source": "Hacker News",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "e6050ba3289d",
+      "title": "On Nigeria’s New Digital Tax",
+      "url": "https://technext24.com/newsletters/on-nigerias-new-digital-tax/",
+      "summary": "",
+      "source": "Technext",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 3,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "cdefed823878",
+      "title": "OpenMono: The open-source mono font",
+      "url": "https://openmono.com/",
+      "summary": "Article URL: https://openmono.com/\nComments URL: https://news.ycombinator.com/item?id=50724381\nPoints: 71\n# Comments: 21",
+      "source": "Hacker News",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "8b54483725c5",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "68901efb9ef0",
+      "title": "The AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships for young Leaders worldwide  (Funded to AFS Youth Assembly in New York, USA and Geneva, Switzerland)",
+      "url": "https://www.opportunitiesforafricans.com/the-astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships/",
+      "summary": "Application Deadline: December 15, 2026 Applications are now open for the 2027 AstraZeneca Young Health Programme AFS Youth Assembly Scholarships. The Young Health Programme (YHP) supports young leade",
+      "source": "Opps4Africans",
+      "angle": "Fresh opportunity for you or PORA Academy — check eligibility.",
+      "score": 3,
+      "date": "2026-12-02",
+      "tags": [
+        "nigeria",
+        "opportunity",
+        "deadline"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "433dc4357138",
+      "title": "The cost of a story, and how it’s gone since we removed the paywall",
+      "url": "https://www.sltrib.com/annual-report-2026/",
+      "summary": "Article URL: https://www.sltrib.com/annual-report-2026/\nComments URL: https://news.ycombinator.com/item?id=50721097\nPoints: 102\n# Comments: 34",
+      "source": "Hacker News",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "443d06c60d2f",
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "f18a04ede78b",
+      "title": "Unnatural Maths",
+      "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+      "summary": "Article URL: https://www.lrb.co.uk/blog/2026/december/unnatural-maths\nComments URL: https://news.ycombinator.com/item?id=50720969\nPoints: 92\n# Comments: 43",
+      "source": "Hacker News",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "d5a4ac3dedbb",
+      "title": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "summary": "https://berkshirehathaway.com/dec0126.pdfhttps://www.nbcnews.com/business/business-news/warren-buffet...\n\nComments URL: https://news.ycombinator.com/item?id=50722317\nPoints: 1491\n# Comments: 569",
+      "source": "Hacker News",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "f9ff98a9e83f",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "source": "TechCrunch",
+      "angle": "Feed into your PhD research or integrate into self-hosted AI infra.",
+      "score": 3,
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "d8f5f2172430",
+      "title": "Meta’s next social app, IRL, is designed to get people offline",
+      "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
+      "summary": "A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends.",
+      "source": "TechCrunch",
+      "angle": "Directly relevant to your Nigerian tech ecosystem work.",
+      "score": 1,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "dd0ed35d6cd7",
+      "title": "These are the gifts developers will actually want",
+      "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "summary": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long.\nThe post These are the gifts developers will ",
+      "source": "GitHub Blog",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 1,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "b2a7c6061623",
+      "title": "Threads now lets users propose and vote on new communities, adds recommendations",
+      "url": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/",
+      "summary": "Threads' latest update around communities gives users another way to shape their algorithm, rather than relying solely on Meta to determine their interests.",
+      "source": "TechCrunch",
+      "angle": "Directly relevant to your Nigerian tech ecosystem work.",
+      "score": 1,
+      "date": "2026-12-02",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
     }
   ],
   "deadlines": [
-    {
-      "title": "The 2027 Jim Leech Mastercard Foundation Fellowship on Entrepreneurship for young African students & recent graduates.",
-      "date": "2026-12-01",
-      "first_seen": "2026-09-25",
-      "source": "Opps4Africans",
-      "url": "https://www.opportunitiesforafricans.com/the-2027-jim-leech-mastercard-foundation-fellowship-on-entrepreneurship/",
-      "article_id": "c09e711bae45"
-    },
-    {
-      "title": "Hong Kong PhD Fellowship Scheme 2027/2028 for study in Hong Kong (Funded)",
-      "date": "2026-12-01",
-      "first_seen": "2026-09-29",
-      "source": "Opps4Africans",
-      "url": "https://www.opportunitiesforafricans.com/hong-kong-phd-fellowship-scheme-2027-2028-for-study-in-hong-kong/",
-      "article_id": "c9af30033469"
-    },
-    {
-      "title": "The Echidna Global Scholars Program 2027 at Brookings Institution, Washington D.C USA ($26,500 USD Stipend & Fully Funded)",
-      "date": "2026-12-01",
-      "first_seen": "2026-10-13",
-      "source": "Opps4Africans",
-      "url": "https://www.opportunitiesforafricans.com/the-echidna-global-scholars-program-2027-at-brookings-institution/",
-      "article_id": "f5b92c5c389f"
-    },
-    {
-      "title": "The Knight-Wallace Journalism Fellowship 2027/2028 for mid-career Journalists to study at the University of Michighan-USA (Fully Funded)",
-      "date": "2026-12-01",
-      "first_seen": "2026-10-17",
-      "source": "Opps4Africans",
-      "url": "https://www.opportunitiesforafricans.com/knight-wallace-journalism-fellowship-2027-2028/",
-      "article_id": "db4aa875dcc1"
-    },
-    {
-      "title": "Chevron Nigeria NMA Undergraduate Internship 2027 for young Nigerian undergraduate students.",
-      "date": "2026-12-01",
-      "first_seen": "2026-11-13",
-      "source": "Opps4Africans",
-      "url": "https://www.opportunitiesforafricans.com/chevron-nigeria-nma-undergraduate-internship-2027-for-young-nigerian-undergraduate-students/",
-      "article_id": "bdcf91521733"
-    },
-    {
-      "title": "The 2027 EJN Story Grants to Report on Mining, Environment and Human Rights in Africa (US $20,000 in grants)",
-      "date": "2026-12-01",
-      "first_seen": "2026-11-18",
-      "source": "Opps4Africans",
-      "url": "https://www.opportunitiesforafricans.com/the-2027-ejn-story-grants-to-report-on-mining-environment-and-human-rights/",
-      "article_id": "9bb8e9a0767f"
-    },
     {
       "title": "The Yale Maurice R. Greenberg World Fellows Program 2027 for mid-career emerging Global Leaders (Fully Funded to Yale University, USA)",
       "date": "2026-12-02",
@@ -193797,6 +194974,14 @@
       "article_id": "3d6bd074f61c"
     },
     {
+      "title": "The United Nations Economic Commission for Africa (UNECA) Senior Fellowship Programme 2026 for African Professionals (Fully Funded plus USD 8,000 monthly stipend)",
+      "date": "2026-12-09",
+      "first_seen": "2026-12-02",
+      "source": "Opps4Africans",
+      "url": "https://www.opportunitiesforafricans.com/the-united-nations-economic-commission-for-africa-uneca-senior-fellowship-programme-2026/",
+      "article_id": "b9a6f0eb2aca"
+    },
+    {
       "title": "The Friedrich-Ebert-Stiftung Young Leaders Programme 2027 for young Cameroonians.",
       "date": "2026-12-10",
       "first_seen": "2026-11-05",
@@ -193941,6 +195126,14 @@
       "article_id": "77cc5fb96a38"
     },
     {
+      "title": "The AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships for young Leaders worldwide  (Funded to AFS Youth Assembly in New York, USA and Geneva, Switzerland)",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-02",
+      "source": "Opps4Africans",
+      "url": "https://www.opportunitiesforafricans.com/the-astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships/",
+      "article_id": "68901efb9ef0"
+    },
+    {
       "title": "The French-African Foundation Young Leaders Program 2027 for young Africans (Fully Funded to  France)",
       "date": "2026-12-16",
       "first_seen": "2026-11-18",
@@ -193995,6 +195188,14 @@
       "source": "Opps4Africans",
       "url": "https://www.opportunitiesforafricans.com/the-global-citizen-prize-cisco-youth-leadership-award-2027/",
       "article_id": "0ea10715bd8f"
+    },
+    {
+      "title": "The Aspire Coronation Trust Foundation 2027 Grants cycle for nonprofits and social enterprises in Africa",
+      "date": "2026-12-18",
+      "first_seen": "2026-12-02",
+      "source": "Opps4Africans",
+      "url": "https://www.opportunitiesforafricans.com/aspire-coronation-trust-foundation-2027-grants-cycle-for-nonprofits-and-social-enterprises-in-africa/",
+      "article_id": "0b3d7dbd4080"
     },
     {
       "title": "The PPS Foundation’s Bursary Programme 2027 for young South African students.",
@@ -194083,6 +195284,14 @@
       "source": "Opps4Africans",
       "url": "https://www.opportunitiesforafricans.com/the-yale-council-on-african-studies-visiting-african-scholars-fellowship-2027-2028/",
       "article_id": "6f8564325c88"
+    },
+    {
+      "title": "The Sundry Foods Restaurant Management Trainee Program 2026 for young Nigerian graduates.",
+      "date": "2026-12-31",
+      "first_seen": "2026-12-02",
+      "source": "Opps4Africans",
+      "url": "https://www.opportunitiesforafricans.com/the-sundry-foods-restaurant-management-trainee-program-2026-for-young-nigerian-graduates/",
+      "article_id": "fd232a5c1159"
     },
     {
       "title": "The Africa–EU Space Partnership Programme (AESPP) Business Innovation Programme for African-registered EO businesses (€20,000 in milestone-based funding)",
@@ -194571,6 +195780,22 @@
       "source": "Opps4Africans",
       "url": "https://www.opportunitiesforafricans.com/the-mozilla-foundations-fellowship-2027-2028-for-innovators-worldwide/",
       "article_id": "7468dec54361"
+    },
+    {
+      "title": "TaiwanICDF’s International Higher Education (Undergraduate, Graduate and PhD) Scholarship Program 2027 for study in Taiwan (Fully Funded)",
+      "date": "2027-03-15",
+      "first_seen": "2026-12-02",
+      "source": "Opps4Africans",
+      "url": "https://www.opportunitiesforafricans.com/taiwanicdfs-international-higher-education-undergraduate-graduate-and-phd-scholarship-program-2027/",
+      "article_id": "cce30054943a"
+    },
+    {
+      "title": "The UNESCO-Equatorial Guinea Fellowship Programme 2027 for Young Women Scientists in Africa.",
+      "date": "2027-03-15",
+      "first_seen": "2026-12-02",
+      "source": "Opps4Africans",
+      "url": "https://www.opportunitiesforafricans.com/the-unesco-equatorial-guinea-fellowship-programme-2027-for-young-women-scientists-in-africa/",
+      "article_id": "e378628fb0a9"
     },
     {
       "title": "The Government of Mauritius Africa Scholarships Scheme 2027 for study in Mauritius (Fully Funded)",
