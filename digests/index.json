@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "last_updated": "2026-12-05T06:01:17Z",
-    "total_articles": 13812,
-    "total_days": 200
+    "last_updated": "2026-12-06T06:01:02Z",
+    "total_articles": 13841,
+    "total_days": 201
   },
   "articles": [
     {
@@ -197946,33 +197946,425 @@
         "deadline"
       ],
       "duplicate_of": null
+    },
+    {
+      "id": "2462dcf17dd7",
+      "title": "Lagos tenants are now spending up to 70% of income on rent – Zylus GCEO",
+      "url": "https://nairametrics.com/2026/12/05/lagos-tenants-are-now-spending-up-to-70-of-income-on-rent-zylus-gceo/",
+      "summary": "In this exclusive interview with Nairametrics, Dr. Oluwatosin Olatujoye, Group Chief Executive Officer of Zylus Group International, a Nigerian business group with interests in property development, r",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 12,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "4582472a28fe",
+      "title": "Binance commits $10 million to crypto security as bitcoin falls below $42,000 on AI fears",
+      "url": "https://nairametrics.com/2026/12/05/binance-commits-10-million-to-crypto-security-as-bitcoin-falls-below-42000-on-ai-fears/",
+      "summary": "Binance, the world's largest cryptocurrency exchange, has launched a programme with an initial commitment of at least $10 million to help the crypto industry prepare for potential threats to encryptio",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 10,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria",
+        "ai"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "b5a4c7708aaa",
+      "title": "Police re-arrest former female fintech employee who fled over alleged N4 billion fraud",
+      "url": "https://nairametrics.com/2026/12/05/police-re-arrest-former-female-fintech-employee-who-fled-over-alleged-n4-billion-fraud/",
+      "summary": "The Nigeria Police Force has re-arrested a former female employee of a financial technology company who fled Nigeria while facing prosecution over alleged fraud involving approximately N4 billion.\nThe",
+      "source": "Nairametrics",
+      "angle": "Nigerian ecosystem pulse — relevant for enterprise consulting and PORA positioning.",
+      "score": 10,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "598ab3ac4a20",
+      "title": "Africa accounts for 70% of World Bank’s private sector investment support",
+      "url": "https://nairametrics.com/2026/12/06/africa-accounts-for-70-of-world-banks-private-sector-investment-support/",
+      "summary": "Africa accounted for 70% of the investment volume supported by the World Bank Group’s International Development Association (IDA) Private Sector Window, which has backed 437 projects across 58 countri",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 9,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "9f1701cb9ad3",
+      "title": "Best performing African currencies in November 2026",
+      "url": "https://nairametrics.com/2026/12/05/best-performing-african-currencies-in-november-2026/",
+      "summary": "Data compiled by Nairametrics Research from official exchange rate figures show that the Liberian dollar recorded the strongest appreciation, followed by the Egyptian pound, Zimbabwe Gold and the Maur",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 9,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "37354102e256",
+      "title": "Dangote, Ovia lead losses as billionaires’ equities holdings fall N87.8 billion",
+      "url": "https://nairametrics.com/2026/12/05/dangote-ovia-lead-losses-as-billionaires-equities-holdings-fall-n87-8-billion/",
+      "summary": "The market value of Nigerian billionaires’ tracked shareholdings on the Nigerian Exchange (NGX) declined by approximately N87.78 billion between November 30 and December 4, 2026, as losses in Dangote ",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 9,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "bda760abecfc",
+      "title": "NNPC signs fresh deal with Chinese consortium to revive Warri, Port Harcourt refineries",
+      "url": "https://nairametrics.com/2026/12/05/nnpc-signs-fresh-deal-with-chinese-consortium-to-revive-warri-port-harcourt-refineries/",
+      "summary": "The Nigerian National Petroleum Company (NNPC) Limited has signed a Collaboration Agreement with a Chinese-backed consortium for a proposed technical equity partnership to rehabilitate and operate the",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 9,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "a013f6e11e86",
+      "title": "Nigeria’s CETA Bill is a misplaced legislative priority",
+      "url": "https://nairametrics.com/2026/12/05/nigerias-ceta-bill-is-a-misplaced-legislative-priority/",
+      "summary": "Nigeria is trying to rebuild growth, improve the business environment, attract investment and implement the major tax reforms passed into law last year.\nThe post Nigeria’s CETA Bill is a misplaced leg",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 9,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "0baa3975430e",
+      "title": "AI use at work remains below 10% despite global adoption surge – OECD",
+      "url": "https://nairametrics.com/2026/12/05/ai-use-at-work-remains-below-10-despite-global-adoption-surge-oecd/",
+      "summary": "The Organisation for Economic Co-operation and Development (OECD) has said fewer than 10% of individuals use generative artificial intelligence (AI) for work daily, highlighting a gap between the rapi",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 7,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria",
+        "ai"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "cbeb58b34a8a",
+      "title": "Best-performing Nigerian stocks for the week ended December 4, 2026",
+      "url": "https://nairametrics.com/2026/12/05/best-performing-nigerian-stocks-for-the-week-ended-december-4-2026/",
+      "summary": "The Nigerian Exchange (NGX) recorded a historic trading week marked by a massive capital expansion alongside benchmark index pullbacks, according to the official weekly report ending December 4, 2026.",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 7,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "1f93eaca7394",
+      "title": "Meta removes 1.8 million suspected sextortion accounts in Nigeria, Côte d’Ivoire",
+      "url": "https://nairametrics.com/2026/12/05/meta-removes-1-8-million-suspected-sextortion-accounts-in-nigeria-cote-divoire/",
+      "summary": "Meta says it removed more than 1.8 million suspected accounts linked to financial sextortion scams in Nigeria and Côte d’Ivoire over the past three months as part of a joint crackdown with law enforce",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 7,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "f43fbc56897f",
+      "title": "Oborevwori signs N1.27 trillion 2027 Delta budget into law",
+      "url": "https://nairametrics.com/2026/12/05/oborevwori-signs-n1-27-trillion-2027-delta-budget-into-law/",
+      "summary": "Delta State Governor, Sheriff Oborevwori, has signed the N1.272 trillion 2027 appropriation bill into law, with capital expenditure increased by N35.2 billion to accommodate priority infrastructure pr",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 7,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "9a823c14abba",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 7,
+      "date": "2026-12-06",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "34a49569329c",
+      "title": "C&I Leasing offers 21.5% on N25 billion commercial paper",
+      "url": "https://nairametrics.com/2026/12/05/ci-leasing-offers-21-5-on-n25-billion-commercial-paper/",
+      "summary": "C&I Leasing Plc has opened an offer to raise N25 billion through its Series 2 Commercial Paper under its N50 billion programme.\nThe post C&I Leasing offers 21.5% on N25 billion commercial paper appear",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "3f6cd2c77abe",
+      "title": "FMCGs in 2026: Who has more cash left for dividends and expansion?",
+      "url": "https://nairametrics.com/2026/12/05/fmcgs-in-2026-who-has-more-cash-left-for-dividends-and-expansion/",
+      "summary": "Nigeria’s leading consumer goods companies generated enough cash to cover their equipment spending in the first nine months of 2026.\nThe post FMCGs in 2026: Who has more cash left for dividends and ex",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "71ff2a85441e",
+      "title": "Lottura Launches a Lottery Nigerians Can Check for Themselves: Every Draw Recorded On-Chain, Every Prize Claimed Straight to Your Wallet",
+      "url": "https://nairametrics.com/2026/12/05/lottura-launches-a-lottery-nigerians-can-check-for-themselves-every-draw-recorded-on-chain-every-prize-claimed-straight-to-your-wallet/",
+      "summary": "Lottura, the blockchain-based lottery whose every draw can be publicly verified, today launched its weekly on-chain draw. Nigerian players can now enter from their phones for 2 USDT per ticket. Each d",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "45bbcd87c1e1",
+      "title": "MTN restores voice and data services after hours-long outage caused by fibre cuts",
+      "url": "https://technext24.com/news/mtn-restore-services-after-fibre-cut-outage/",
+      "summary": "Leading telecoms company MTN Nigeria has announced it has restored voice, SMS, and data services after a widespread…",
+      "source": "Technext",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "491360ca9442",
+      "title": "Nairametrics set to host The Money Fair W.I.S.E. 2.0",
+      "url": "https://nairametrics.com/2026/12/05/nairametrics-set-to-host-the-money-fair-w-i-s-e-2-0/",
+      "summary": "Nigeria’s leading financial publication, Nairametrics, is set to host the second edition of its Money Fair, an investment and financial empowerment marketplace designed to connect Nigerians with finan",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "151faf0ec9b9",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "source": "TechCrunch",
+      "angle": "Feed into your PhD research or integrate into self-hosted AI infra.",
+      "score": 6,
+      "date": "2026-12-06",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "1768ed72da7f",
+      "title": "The CoRE-MH African Migration & Health Policy Dialogue and Training Workshop 2027 for early-career researchers (Fully Funded to Addis Ababa, Ethiopia)",
+      "url": "https://www.opportunitiesforafricans.com/the-core-mh-african-migration-health-policy-dialogue-and-training-workshop-2027/",
+      "summary": "Application Deadline: 30 December 2026 Applications are now open for the 2027 African Migration & Health Policy Dialogue and Training Workshop. Following the 2025 Winter School and the 2026 Spring…\nTh",
+      "source": "Opps4Africans",
+      "angle": "Fresh opportunity for you or PORA Academy — check eligibility.",
+      "score": 6,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria",
+        "deadline"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "8cf85f4daae6",
+      "title": "The EU-Funded SYNAPSE Youth Facilitators Programme 2027 for young Africans (Training and facilitation allowance available)",
+      "url": "https://www.opportunitiesforafricans.com/the-eu-funded-synapse-youth-facilitators-programme-2027/",
+      "summary": "Application Deadline: January 15, 2027 Applications are now open for the 2027 SYNAPSE Youth Facilitators Programme. Train as a Youth Facilitator in Systems Thinking and lead virtual exchanges that con",
+      "source": "Opps4Africans",
+      "angle": "General opportunity — review if relevant to your network.",
+      "score": 6,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria",
+        "deadline"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "43cbb458cb2d",
+      "title": "The Google Play x Unity Game Developer Training Program 2027 for African game developers.",
+      "url": "https://www.opportunitiesforafricans.com/the-google-play-x-unity-game-developer-training-program-2027-for-african-game-developers/",
+      "summary": "Application Deadline: 13 December 2026. Applications are now open for the 2027 Google Play x Unity Game Developer Training Program. The Google Play x Unity Game Developer Training Program is…\nThe post",
+      "source": "Opps4Africans",
+      "angle": "General opportunity — review if relevant to your network.",
+      "score": 6,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria",
+        "deadline"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "c235a3dd9fc7",
+      "title": "Why Dangote wanted 10 million shareholders in Refinery IPO – Expert",
+      "url": "https://nairametrics.com/2026/12/05/why-dangote-wanted-10-million-shareholders-in-refinery-ipo-expert/",
+      "summary": "Aliko Dangote’s ambition to attract millions of investors to the Dangote Petroleum Refinery’s initial public offering (IPO) was partly aimed at building a shareholder base that could serve as protecti",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "e4159247a662",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-06",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "677deb381c17",
+      "title": "Lottura takes lottery draws on-chain, letting players verify results independently",
+      "url": "https://technext24.com/news/lottura-takes-lottery-draws-on-chain/",
+      "summary": "For many years, playing the lottery has meant entering into a simple agreement: choose your numbers, buy a…",
+      "source": "Technext",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 3,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "233b6494691e",
+      "title": "OECD warns El Niño could drive global food prices up for two years",
+      "url": "https://nairametrics.com/2026/12/05/oecd-warns-el-nino-could-drive-global-food-prices-up-for-two-years/",
+      "summary": "The Organisation for Economic Co-operation and Development (OECD) has warned that a very strong El Niño could worsen global food price pressures by reducing agricultural production and disrupting crop",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 3,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "0f6f85e6ad86",
+      "title": "The Coronation Fund Managers Graduate Programmes 2027 for South African graduates.",
+      "url": "https://www.opportunitiesforafricans.com/the-coronation-fund-managers-graduate-programmes-2027-for-south-african-graduates/",
+      "summary": "Application Deadline:  31 January 2027. Applications are now open for the 2027 Coronation Fund Managers Graduate Programme. Coronation Fund Managers is inviting applications from suitably qualified gr",
+      "source": "Opps4Africans",
+      "angle": "General opportunity — review if relevant to your network.",
+      "score": 3,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria",
+        "deadline"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "380ced7f348d",
+      "title": "The Professional Provident Society (PPS) Pioneer Scholarship 2027 for young South Africans.",
+      "url": "https://www.opportunitiesforafricans.com/the-professional-provident-society-pps-pioneer-scholarship-2027-for-young-south-africans/",
+      "summary": "Application Deadline: 5 January 2027 Applications are now open for the 2027 Professional Provident Society (PPS) Pioneer Scholarship. Now in its third year, the PPS Pioneer Scholarship continues to cr",
+      "source": "Opps4Africans",
+      "angle": "Fresh opportunity for you or PORA Academy — check eligibility.",
+      "score": 3,
+      "date": "2026-12-06",
+      "tags": [
+        "nigeria",
+        "opportunity",
+        "deadline"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "5055b6a5e72f",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-06",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
     }
   ],
   "deadlines": [
-    {
-      "title": "The International Monetary Fund (IMF) 2027 Economist Program for recent PhD graduates (three-year program at the IMF Washington D.C. headquarters).",
-      "date": "2026-12-05",
-      "first_seen": "2026-10-02",
-      "source": "Opps4Africans",
-      "url": "https://www.opportunitiesforafricans.com/the-international-monetary-fund-imf-2027-economist-program/",
-      "article_id": "11620c6aed6d"
-    },
-    {
-      "title": "The Internet Corporation for Assigned Names and Numbers (ICANN89) Policy Forum Fellowship Program 2027 (Fully Funded to Vancouver, Canada)",
-      "date": "2026-12-05",
-      "first_seen": "2026-11-10",
-      "source": "Opps4Africans",
-      "url": "https://www.opportunitiesforafricans.com/the-internet-corporation-for-assigned-names-and-numbers-icann89-policy-forum-fellowship-program-2027/",
-      "article_id": "0a76e595ee63"
-    },
-    {
-      "title": "The WINIR Young Scholars Pre-Conference Workshop on Innovation, Institutions & Inclusion for early career researchers ( São Paulo, Brazil)",
-      "date": "2026-12-05",
-      "first_seen": "2026-11-24",
-      "source": "Opps4Africans",
-      "url": "https://www.opportunitiesforafricans.com/the-winir-young-scholars-pre-conference-workshop-on-innovation-institutions-inclusion/",
-      "article_id": "79e083647ddc"
-    },
     {
       "title": "D-Prize Challenge 2026/2027 for Social Entrepreneurs to fight Poverty ($USD 20,000)",
       "date": "2026-12-06",
@@ -198124,6 +198516,14 @@
       "source": "Opps4Africans",
       "url": "https://www.opportunitiesforafricans.com/the-unhcr-duolingo-university-access-programme-2027-for-bachelors-degrees/",
       "article_id": "a2c3e7b073a0"
+    },
+    {
+      "title": "The Google Play x Unity Game Developer Training Program 2027 for African game developers.",
+      "date": "2026-12-13",
+      "first_seen": "2026-12-06",
+      "source": "Opps4Africans",
+      "url": "https://www.opportunitiesforafricans.com/the-google-play-x-unity-game-developer-training-program-2027-for-african-game-developers/",
+      "article_id": "43cbb458cb2d"
     },
     {
       "title": "The Sciences Po Mastercard Foundation Scholars Program 2027 for Graduate Study in France (Fully Funded to France)",
@@ -198334,6 +198734,14 @@
       "article_id": "3d34f6b55e8b"
     },
     {
+      "title": "The CoRE-MH African Migration & Health Policy Dialogue and Training Workshop 2027 for early-career researchers (Fully Funded to Addis Ababa, Ethiopia)",
+      "date": "2026-12-30",
+      "first_seen": "2026-12-06",
+      "source": "Opps4Africans",
+      "url": "https://www.opportunitiesforafricans.com/the-core-mh-african-migration-health-policy-dialogue-and-training-workshop-2027/",
+      "article_id": "1768ed72da7f"
+    },
+    {
       "title": "FAO Regional Office for Africa (RAF) 2027 Internship Programme for young Africans.",
       "date": "2026-12-31",
       "first_seen": "2026-09-22",
@@ -198428,6 +198836,14 @@
       "source": "Opps4Africans",
       "url": "https://www.opportunitiesforafricans.com/ned-reagan-fascell-democracy-fellows-program-2027-2028/",
       "article_id": "3ed761cc816e"
+    },
+    {
+      "title": "The Professional Provident Society (PPS) Pioneer Scholarship 2027 for young South Africans.",
+      "date": "2027-01-05",
+      "first_seen": "2026-12-06",
+      "source": "Opps4Africans",
+      "url": "https://www.opportunitiesforafricans.com/the-professional-provident-society-pps-pioneer-scholarship-2027-for-young-south-africans/",
+      "article_id": "380ced7f348d"
     },
     {
       "title": "The Mastercard Foundation AfOx Scholarship Programme 2027/2028 for young Africans ( Funded MBA study at the University of Oxford, United Kingdom)",
@@ -198670,6 +199086,14 @@
       "article_id": "8044ef961b92"
     },
     {
+      "title": "The EU-Funded SYNAPSE Youth Facilitators Programme 2027 for young Africans (Training and facilitation allowance available)",
+      "date": "2027-01-15",
+      "first_seen": "2026-12-06",
+      "source": "Opps4Africans",
+      "url": "https://www.opportunitiesforafricans.com/the-eu-funded-synapse-youth-facilitators-programme-2027/",
+      "article_id": "8cf85f4daae6"
+    },
+    {
       "title": "The Fate Foundation Youth Entrepreneurship Incubation Programme (YEIP) 2027 for young Nigerian Entrepreneurs.",
       "date": "2027-01-16",
       "first_seen": "2026-11-29",
@@ -198852,6 +199276,14 @@
       "source": "Opps4Africans",
       "url": "https://www.opportunitiesforafricans.com/the-office-of-the-high-commissioner-for-human-rights-un-ohchr-minorities-fellowship-programme-2027/",
       "article_id": "934ab2644803"
+    },
+    {
+      "title": "The Coronation Fund Managers Graduate Programmes 2027 for South African graduates.",
+      "date": "2027-01-31",
+      "first_seen": "2026-12-06",
+      "source": "Opps4Africans",
+      "url": "https://www.opportunitiesforafricans.com/the-coronation-fund-managers-graduate-programmes-2027-for-south-african-graduates/",
+      "article_id": "0f6f85e6ad86"
     },
     {
       "title": "St. Gallen Symposium Global Ideas Competition 2027 (CHF 20,000 Prize & expenses-paid participation to the 56th St. Gallen Symposium in Switzerland)",
