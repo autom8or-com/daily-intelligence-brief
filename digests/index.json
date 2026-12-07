@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "last_updated": "2026-12-06T06:01:02Z",
-    "total_articles": 13841,
-    "total_days": 201
+    "last_updated": "2026-12-07T06:01:26Z",
+    "total_articles": 13862,
+    "total_days": 202
   },
   "articles": [
     {
@@ -198362,41 +198362,308 @@
         "tech"
       ],
       "duplicate_of": null
+    },
+    {
+      "id": "1dec7a1eb6c3",
+      "title": "Dangote Refinery leads Nigeria’s most profitable listed oil and gas companies in 9M 2026",
+      "url": "https://nairametrics.com/2026/12/06/dangote-refinery-leads-nigerias-most-profitable-listed-oil-and-gas-companies-in-9m-2026/",
+      "summary": "An analysis by Nairametrics Research shows that the eight oil and gas companies assessed recorded a combined profit after tax (PAT) of N6.99 trillion, largely driven by the earnings of Dangote Petrole",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 9,
+      "date": "2026-12-07",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "a5c5287b7b37",
+      "title": "Farmers Mutual Hail acquires AXA XL-owned crop insurance provider - Insurance Business",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSVpCT1RvYTNCNnROUW9QVW1oOEZTRmxxUzNTQzJXbmFNWm9vWGJ6dnBvVlJ2cUpnOFNGM2Zlc0FaX3RNOGFwM0pVdEVkMWdSc3pselpxREU5bXAxUXJGYlAxQ2EzZTJJUGdoWi1lZUJyY1NZQl9rZWphaHAzZ2k3NE5NdXBPUjM1dGthYnVpcDBrMWY0OU5yTnVfdWVCNWhsOE5nWmJFeFNoQXBYc2dJVk5LZzNXMVRFOWpqdDA5c29sRDRuemxJV2hrX2w4bTZT?oc=5",
+      "summary": "Farmers Mutual Hail acquires AXA XL-owned crop insurance provider  Insurance Business",
+      "source": "AXA AI & Digital",
+      "angle": "AXA Group AI win — identify parallel adaptation path for AXA Mansard Nigeria.",
+      "score": 9,
+      "date": "2026-12-07",
+      "tags": [
+        "axa"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "d6a46c1c8dba",
+      "title": "6 major crypto policies that redefined Nigeria’s digital asset market in 2026",
+      "url": "https://nairametrics.com/2026/12/06/6-major-crypto-policies-that-redefined-nigerias-digital-asset-market-in-2026/",
+      "summary": "Nigeria's cryptocurrency industry is facing a more structured and demanding regulatory environment as the Federal Government intensifies efforts to bring digital asset businesses within the country's ",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 7,
+      "date": "2026-12-07",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "5a15bc68310b",
+      "title": "NDLEA intercepts meth hidden in fufu, arrests Ghanaian, seizes 120,000 codeine bottles",
+      "url": "https://nairametrics.com/2026/12/07/ndlea-intercepts-meth-hidden-in-fufu-arrests-ghanaian-seizes-120000-codeine-bottles/",
+      "summary": "The Lagos State Government is targeting the first quarter of 2027 to commence operations at its 400-hectare Central Food Security and Logistics Park in Ketu-Ereyun, Epe, as construction reaches its fi",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 7,
+      "date": "2026-12-07",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "48ade97786fe",
+      "title": "AI models found a flaw in internet encryption. Here is why you should care",
+      "url": "https://technext24.com/explainer/ai-found-a-flaw-in-internet-encryption/",
+      "summary": "OpenAI and Anthropic have disclosed that their researchers, while testing unreleased AI models, separately found weaknesses in some…",
+      "source": "Technext",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-07",
+      "tags": [
+        "nigeria",
+        "ai"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "5de3c8347370",
+      "title": "CPPE urges businesses to pass tax savings to consumers through lower prices",
+      "url": "https://nairametrics.com/2026/12/07/cppe-urges-businesses-to-pass-tax-savings-to-consumers-through-lower-prices/",
+      "summary": "The Centre for the Promotion of Private Enterprise (CPPE) has urged Nigerian businesses to reflect savings from the Federal Government’s new tax concessions in the prices of goods and services rather ",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-07",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "b51b14a5f750",
+      "title": "Court orders forfeiture of ex-accountant’s Lagos property, Lexus SUV over alleged payroll fraud",
+      "url": "https://nairametrics.com/2026/12/06/court-orders-forfeiture-of-ex-accountants-lagos-property-lexus-suv-over-alleged-payroll-fraud/",
+      "summary": "The Federal High Court has ordered the final forfeiture of a Lagos property and a Lexus RX 330 SUV traced to a former accountant over alleged payroll fraud involving his former employer.\nThe post Cour",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-07",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "d6c844b7169f",
+      "title": "How much it costs to travel out of Lagos this Christmas",
+      "url": "https://nairametrics.com/2026/12/06/how-much-it-costs-to-travel-out-of-lagos-this-christmas/",
+      "summary": "As the Christmas and New Year celebrations draw closer, the familiar December rush out of Lagos is gathering momentum, with residents preparing to return to their hometowns and reunite with family and",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-07",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "a471a72b2c19",
+      "title": "NESG: Nigerian businesses remain cautious ahead of 2027 elections despite festive demand",
+      "url": "https://nairametrics.com/2026/12/06/nesg-nigerian-businesses-remain-cautious-ahead-of-2027-elections-despite-festive-demand/",
+      "summary": "Nigerian businesses are maintaining a cautious outlook despite expectations of stronger consumer demand during the festive season, as uncertainty surrounding the 2027 general elections and persistent ",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-07",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "cd6dd4cf5c7a",
+      "title": "NGX equities investors pay more as share prices outrun earnings in 2026",
+      "url": "https://nairametrics.com/2026/12/06/ngx-equities-investors-pay-more-as-share-prices-outrun-earnings-in-2026/",
+      "summary": "For many of Nigeria's largest listed companies, share prices have risen faster than earnings, leaving new investors paying more for every naira of profit the companies generate.\nThe post NGX equities ",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-07",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "0272395aa802",
+      "title": "Sabotage accounts for 49.6% of Nigeria’s 357 oil spills in 2025 – NUPRC",
+      "url": "https://nairametrics.com/2026/12/06/sabotage-accounts-for-49-6-of-nigerias-357-oil-spills-in-2025-nuprc/",
+      "summary": "Sabotage accounted for 177 of the 357 oil spill incidents recorded in Nigeria’s oil and gas industry in 2025, representing 49.6% of the total, according to the Nigerian Upstream Petroleum Regulatory C",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-07",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "528b7b9d8d13",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 6,
+      "date": "2026-12-07",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "36153daa2663",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "source": "TechCrunch",
+      "angle": "Directly relevant to your Nigerian tech ecosystem work.",
+      "score": 4,
+      "date": "2026-12-07",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "585637ef8c05",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "source": "TechCrunch",
+      "angle": "Directly relevant to your Nigerian tech ecosystem work.",
+      "score": 4,
+      "date": "2026-12-07",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "7f58a284895a",
+      "title": "Canada sets 2027 study permit target at 403,000, cuts new student intake",
+      "url": "https://nairametrics.com/2026/12/06/canada-sets-2027-study-permit-target-at-403000-cuts-new-student-intake/",
+      "summary": "Canada has set a target of 403,000 study permits for 2027, reducing the number of permits earmarked for newly arriving international students by 3.2% as the country continues efforts to control its te",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 3,
+      "date": "2026-12-07",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "1e71e6864f64",
+      "title": "Delayed VAT refunds weigh more heavily on small businesses, IMF study finds",
+      "url": "https://nairametrics.com/2026/12/06/delayed-vat-refunds-weigh-more-heavily-on-small-businesses-imf-study-finds/",
+      "summary": "Small businesses are more likely than larger firms to consider value-added tax (VAT) refund procedures too lengthy or complicated, with improvements in tax administration helping to reduce the burden.",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 3,
+      "date": "2026-12-07",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "d5ee7ea95e3c",
+      "title": "FG to launch Nigerian Design System for government websites: What it is and what became of the last attempt",
+      "url": "https://technext24.com/explainer/nigerian-design-system-explained/",
+      "summary": "The Federal Government will unveil the Nigerian Design System on Monday, December 7, a common set of rules,…",
+      "source": "Technext",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 3,
+      "date": "2026-12-07",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "8904a545383e",
+      "title": "Ghana appoints former Tema Oil Refinery MD to head Cocoa Processing Company",
+      "url": "https://nairametrics.com/2026/12/06/ghana-appoints-former-tema-oil-refinery-md-to-head-cocoa-processing-company/",
+      "summary": "Ghana has appointed former Tema Oil Refinery (TOR) Managing Director Kwame Awuah-Darko to lead the state-owned Cocoa Processing Company (CPC), as the government intensifies efforts to revive the strug",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 3,
+      "date": "2026-12-07",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "df3dd71cac62",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "summary": "This was probably inevitable.",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-07",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "17ce7e02703f",
+      "title": "WIPO Young Experts Program 2027/2028 for emerging Intellectual Property leaders (Funded to Geneva, Switzerland, plus a 5,000 CHF monthly stipend)",
+      "url": "https://www.opportunitiesforafricans.com/wipo-young-experts-program-2027-2028/",
+      "summary": "Application Deadline: December 17, 2026 Applications are now open for the 2027 WIPO Young Experts Program. The WIPO Young Experts Program (YEP) supports the development of early-career professionals w",
+      "source": "Opps4Africans",
+      "angle": "General opportunity — review if relevant to your network.",
+      "score": 3,
+      "date": "2026-12-07",
+      "tags": [
+        "nigeria",
+        "deadline"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "70f6cb18cfa7",
+      "title": "chore(deps): update Puppeteer and preserve export wait modes (#359)",
+      "url": "https://github.com/OpenCoworkAI/open-codesign/commit/e3bc45c9984820dc9869bcb6c48b55f06ca93284",
+      "summary": "",
+      "source": "OpenCo Commits",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-07",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
     }
   ],
   "deadlines": [
-    {
-      "title": "D-Prize Challenge 2026/2027 for Social Entrepreneurs to fight Poverty ($USD 20,000)",
-      "date": "2026-12-06",
-      "first_seen": "2026-09-19",
-      "source": "Opps4Africans",
-      "url": "https://www.opportunitiesforafricans.com/d-prize-challenge-2026-2027-for-social-entrepreneurs-to-fight-poverty/",
-      "article_id": "cee474fbe766"
-    },
-    {
-      "title": "International Women’s Media Foundation (IWMF) Kim Wall Memorial Fund 2027 forwomen or nonbinary reporters ($USD 5,000 Grant)",
-      "date": "2026-12-06",
-      "first_seen": "2026-11-13",
-      "source": "Opps4Africans",
-      "url": "https://www.opportunitiesforafricans.com/international-womens-media-foundation-iwmf-kim-wall-memorial-fund-2027/",
-      "article_id": "b10a02f75347"
-    },
-    {
-      "title": "The taz Panter Foundation Rest & Resilience Fellowship 2027 for journalists worldwide (Fully Funded to Berlin, Germany)",
-      "date": "2026-12-06",
-      "first_seen": "2026-11-20",
-      "source": "Opps4Africans",
-      "url": "https://www.opportunitiesforafricans.com/the-taz-panter-foundation-rest-resilience-fellowship-2027-for-journalists-worldwide/",
-      "article_id": "947d533b916f"
-    },
-    {
-      "title": "The Sankofa Fusion Residency II Program 2027 for emerging and mid-career creatives (Fully Funded to Accra, Ghana)",
-      "date": "2026-12-06",
-      "first_seen": "2026-12-01",
-      "source": "Opps4Africans",
-      "url": "https://www.opportunitiesforafricans.com/the-sankofa-fusion-residency-ii-program-2027/",
-      "article_id": "5be143aafeb3"
-    },
     {
       "title": "Airtel Africa Foundation Tech Fellowship 2026/2027 Undergraduate Scholarship for young Nigerians. (Fully Funded)",
       "date": "2026-12-07",
@@ -198644,6 +198911,14 @@
       "source": "Opps4Africans",
       "url": "https://www.opportunitiesforafricans.com/the-gsma-innovation-fund-for-ai-enabled-financial-health-2026/",
       "article_id": "eb442876bfea"
+    },
+    {
+      "title": "WIPO Young Experts Program 2027/2028 for emerging Intellectual Property leaders (Funded to Geneva, Switzerland, plus a 5,000 CHF monthly stipend)",
+      "date": "2026-12-17",
+      "first_seen": "2026-12-07",
+      "source": "Opps4Africans",
+      "url": "https://www.opportunitiesforafricans.com/wipo-young-experts-program-2027-2028/",
+      "article_id": "17ce7e02703f"
     },
     {
       "title": "The Allianz x Social Shifters MoveNow Social Innovation Challenge 2026 for youth-led solutions ($USD90,000 in funding)",
