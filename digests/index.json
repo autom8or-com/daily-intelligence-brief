@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "last_updated": "2026-12-17T06:01:06Z",
-    "total_articles": 14473,
-    "total_days": 212
+    "last_updated": "2026-12-18T06:01:41Z",
+    "total_articles": 14531,
+    "total_days": 213
   },
   "articles": [
     {
@@ -207420,33 +207420,838 @@
         "nigeria"
       ],
       "duplicate_of": null
+    },
+    {
+      "id": "8931a94f12a3",
+      "title": "Paygent launches wallet that lets Nigerians make payments through ChatGPT and Claude",
+      "url": "https://technext24.com/news/paygent-wallet-payments-through-ai-apps/",
+      "summary": "Paygent, a new fintech platform, has launched a wallet that allows Nigerians to make payments through artificial intelligence…",
+      "source": "Technext",
+      "angle": "Nigerian ecosystem pulse — relevant for enterprise consulting and PORA positioning.",
+      "score": 13,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria",
+        "ai"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "1d3c6b988860",
+      "title": "Business Meets Culture as US Consul General Hosts Segun Adebutu, American R&B Icons in Lagos",
+      "url": "https://nairametrics.com/2026/12/17/business-meets-culture-as-us-consul-general-hosts-segun-adebutu-american-rb-icons-in-lagos/",
+      "summary": "Executive Vice Chairman of Romulus Group, Segun Adebutu, has advocated stronger trade and investment ties between Nigeria and the United States, identifying the solid minerals sector as a strategic fr",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 12,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "e0012934d91e",
+      "title": "How we built an AI SDR that aligns with our company values",
+      "url": "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/",
+      "summary": "Putting agents in front of customers can come with risks. n8n automation engineer Josef Hlava and GTM leader Walid Sharif explain how they built a sales agent that creates real revenue outcomes while ",
+      "source": "n8n Blog",
+      "angle": "Enhance enterprise n8n flows or add to PORA AI Automation curriculum.",
+      "score": 12,
+      "date": "2026-12-18",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "1764e3102d8f",
+      "title": "In 2026, partners chose n8n as the AI orchestration layer",
+      "url": "https://blog.n8n.io/partner-ecosystem-2026/",
+      "summary": "Enterprises don't adopt AI alone. Getting AI agents out of pilots and into core business operations takes a platform that connects to every system, and people who know how to design, govern and run wo",
+      "source": "n8n Blog",
+      "angle": "Enhance enterprise n8n flows or add to PORA AI Automation curriculum.",
+      "score": 12,
+      "date": "2026-12-18",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "b5e09a0dfca8",
+      "title": "Lagos, Edo lead Nigeria’s state electricity market as $29 billion opportunity emerges – Report",
+      "url": "https://nairametrics.com/2026/12/17/lagos-edo-lead-nigerias-state-electricity-market-as-29-billion-opportunity-emerges-report/",
+      "summary": "Lagos and Edo have emerged as Nigeria’s leading states in electricity market development, with a new report estimating the annual commercial opportunity in the sector at more than $29 billion.\nThe pos",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 12,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "92d040f7eb1c",
+      "title": "Nigeria’s telecom operators face a new accountability test as Airtel opens up network data",
+      "url": "https://nairametrics.com/2026/12/17/nigerias-telecom-operators-face-a-new-accountability-test-as-airtel-opens-up-network-data/",
+      "summary": "For Nigeria’s telecommunications industry, the challenge is no longer simply expanding network coverage. It is ensuring that billions of naira committed to infrastructure translate into reliable conne",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 12,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "d09bcb2ff22c",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.\nThe post How GitHub",
+      "source": "GitHub Blog",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 11,
+      "date": "2026-12-18",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "e3a05ccb911b",
+      "title": "Proforce Expands Security Capabilities Through Defence Manufacturing and Cybersecurity Training",
+      "url": "https://nairametrics.com/2026/12/17/proforce-expands-security-capabilities-through-defence-manufacturing-and-cybersecurity-training/",
+      "summary": "As security threats become increasingly complex, the need for indigenous capabilities across physical and digital security has never been greater. Proforce has established itself as a Nigerian defence",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 10,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "50a41a852d3c",
+      "title": "AI fuels cyberattacks as defenses evolve - businessinsurance.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMlUxSDd3aHVHRmVGNDYyZXFaVDFvNFlTa2Q2UDRfUkNIc2xWeHVtdFEzVlNVNEhnN25MaHctSWViQ0U4TFV5aW5JVmUwWDdESmZtaDJvODRJMXNleVBmNldSVnRVQ3pJdGM4ZXZ4SlBoQlRPazRscHBFdFdVUjJzbQ?oc=5",
+      "summary": "AI fuels cyberattacks as defenses evolve  businessinsurance.com",
+      "source": "AXA XL & Innovation",
+      "angle": "AXA Group AI win — identify parallel adaptation path for AXA Mansard Nigeria.",
+      "score": 9,
+      "date": "2026-12-18",
+      "tags": [
+        "axa",
+        "ai"
+      ],
+      "duplicate_of": "2026-11-24"
+    },
+    {
+      "id": "480d320db7e9",
+      "title": "AXA Switzerland case study - Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ualhHTEM4ZFYwX3JLMmJGak8wbFZHbVg1VTNDTlJjUWVnZXFUUFFiaVhtVW0wdzNTQzE5YUR4WVJ1SjVkQTdwY21kTVlnUzdCeHlGLUl5N0RWajEyUGhWeFROSQ?oc=5",
+      "summary": "AXA Switzerland case study  Google Cloud",
+      "source": "AXA AI & Digital",
+      "angle": "AXA Group AI win — identify parallel adaptation path for AXA Mansard Nigeria.",
+      "score": 9,
+      "date": "2026-12-18",
+      "tags": [
+        "axa"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "2810d1fdd2c9",
+      "title": "AXA UK & Ireland overhauls structure with combined commercial and retail business - Insurance Business",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNam01TjVzZXRKRmd2YzVBanMwVzJlc3ROeG80bXhIdldfY0J5cWg4dnlCU1VxQldjSHRBU0hROEVDQ2lHZ1ZucGRmZXFDVXIzUUFIdkZyOFE3enE0ZkNuRGc2S3BxQ0hYZUtudjh3ZHc4NlVlcWQtWHVLcE9fNTlCeEdQSXk0OHRyOW5rU0xYTnF1ODFMSWR1RktVRENqbHUxa0tlZmtaQUxmU2h3MTB3YkxwcDlOV0UtZXpBQk9MZ1VYLUhmbXJ6WXVRWjN6XzFpZzBNMGtXLWtDNEJkNHpzcWdQNmJxcXo5bkE?oc=5",
+      "summary": "AXA UK & Ireland overhauls structure with combined commercial and retail business  Insurance Business",
+      "source": "AXA AI & Digital",
+      "angle": "AXA Group AI win — identify parallel adaptation path for AXA Mansard Nigeria.",
+      "score": 9,
+      "date": "2026-12-18",
+      "tags": [
+        "axa"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "f379065d26d0",
+      "title": "AXA XL Leverages AI to Enhance Its Property Risk Engineering Capabilities Using Expert System's Cogito Platform - InsuranceNewsNet",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSFFaeTBIUE51aUJWM0RYOUxwTjBOalBsX2lHeGUtdDNHXzZvc2dYTXdxVzhDSDctUTVqWlBRVnlXall0Q3o0R2NFTXZWM1FpdDM4eXlUcXhiNkVGdncwU0Zpc3I1bTFFamZ6QlNORjRjUC1DOGhmU0FHM3ZwRGhEM0NwV2VJQXdESVZ0Ry1LZHMxSUpmMlNhTHVMandDdjAtYm8tRHdiVWcwRG96RlIzWmFCRWZrVEp1ejJqZWdrc0pDNlVHTzlXQ0JFQXByRTlBcDNoU0RpTlZvN0lMMlN3OTZB?oc=5",
+      "summary": "AXA XL Leverages AI to Enhance Its Property Risk Engineering Capabilities Using Expert System's Cogito Platform  InsuranceNewsNet",
+      "source": "AXA XL & Innovation",
+      "angle": "AXA Group AI win — identify parallel adaptation path for AXA Mansard Nigeria.",
+      "score": 9,
+      "date": "2026-12-18",
+      "tags": [
+        "axa",
+        "ai"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "6239c0fbcfd1",
+      "title": "AXA XL names Jiten Halai global CUO of Structured Risk Solutions - Insurance Business",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM2VzU1Bwb1E1SHR0Njl4TmIzRjVtMHEyNVJwOWNfdkQtTkJnbzBRMTFkcGxWejAxQ0dGcFkzUXhYRnFkMEYxZW9NZEptQzBBUmhydTdlUEVFd3U4YlVJcWJaZVZiRHM4V2N3UW40ZGRmUi14WVlkUWRfMExPbkNObDNFdjgxQVNtWlkxbHRRN0s0ajJvdEZKTzhDVjZ6UFJ6SVd0MndmcDlOX3VTNnBhMFBrV3Zvck01WXRleGZrdlR1Z3ViUTN5RjZYM3VJbldw?oc=5",
+      "summary": "AXA XL names Jiten Halai global CUO of Structured Risk Solutions  Insurance Business",
+      "source": "AXA XL & Innovation",
+      "angle": "AXA Group AI win — identify parallel adaptation path for AXA Mansard Nigeria.",
+      "score": 9,
+      "date": "2026-12-18",
+      "tags": [
+        "axa",
+        "ai"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "b37484ec400b",
+      "title": "AXA XL names a loss-sensitive casualty specialist as umbrella capacity stays constrained - Insurance Business",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbUkwc0J4UHNibHVBdjc0eVQ3RDhmeklTT28zTE4xWUZLOUJHZ2xwWWNWOW9ac2w3aXRwdDdBQzU2WWVGWWthbjBpX3N5bk0zQ2JJWWpZRXd6dC10Nml2dFRhSDNmNy1feW93UkMxalRUMlBNUUJhYWJWTnpfTzFqOEg1RGJOTUZJOWkzOF9Wa1EwRTAzNFpvakNNQng3bWxNbTdjRi1WbnotWFFPem9UOUpqY2dzZVZmSlZCNWl3S1RwS21paE1OTEtaT1N5SU1SQ0l4V2Nmakx2cmVEbDJxMFJ4bnhZNzBIWkxxaW1WUQ?oc=5",
+      "summary": "AXA XL names a loss-sensitive casualty specialist as umbrella capacity stays constrained  Insurance Business",
+      "source": "AXA AI & Digital",
+      "angle": "AXA Group AI win — identify parallel adaptation path for AXA Mansard Nigeria.",
+      "score": 9,
+      "date": "2026-12-18",
+      "tags": [
+        "axa"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "bed29cbbae62",
+      "title": "Access Bank Outlines Path to Bankable Climate Investment at Nigeria Climate Change Assembly 2026",
+      "url": "https://nairametrics.com/2026/12/17/access-bank-outlines-path-to-bankable-climate-investment-at-nigeria-climate-change-assembly-2026/",
+      "summary": "Access Bank has called for stronger collaboration among government, regulators, investors and project developers to turn Nigeria’s climate ambitions into investments that can be financed. The Group Ch",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 9,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "7b7c9d5b8db9",
+      "title": "BMA conference: P&C leaders say data, AI, tech are reshaping risk decisions - Bermuda Re",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0EwVTJPQ1ZKU0tPcjdFTjJ3WEVNTmFpUGx0U1FTU19sLWNfc3d1ZWpOZUlnQXFGTUNzX3podEFaQTNpc3BKbldGVndtZ3R4Tm1vTks1c2FJaEZ6MmhZbWhETGZEbHZwYnFiZnhVV2s0ZThlLWRybVlfcHpnbEZQWGZPTjBwMFpTMGk5NmtxaVRtWmNqQTZYWWVQVzJWNzV2N2Y0TTRycmFRalU2QkNJTWlsWGNhMlBF?oc=5",
+      "summary": "BMA conference: P&C leaders say data, AI, tech are reshaping risk decisions  Bermuda Re",
+      "source": "AXA XL & Innovation",
+      "angle": "AXA Group AI win — identify parallel adaptation path for AXA Mansard Nigeria.",
+      "score": 9,
+      "date": "2026-12-18",
+      "tags": [
+        "axa"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "3ccd78fe7a4a",
+      "title": "EFCC arrests fleeing Jide Omokore to serve jail term over $1.6 billion oil fraud",
+      "url": "https://nairametrics.com/2026/12/18/efcc-arrests-fleeing-jide-omokore-to-serve-jail-term-over-1-6-billion-oil-fraud/",
+      "summary": "The Economic and Financial Crimes Commission (EFCC) has arrested oil businessman Jide Omokore to begin serving his seven-year jail term over a $1.6 billion oil fraud case involving the Nigerian Petrol",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 9,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "0436e17b7137",
+      "title": "How The Kilishi Republic uses WhatsApp Business to turn conversations into sales.",
+      "url": "https://nairametrics.com/2026/12/17/how-the-kilishi-republic-uses-whatsapp-business-to-turn-conversations-into-sales/",
+      "summary": "For many lovers of Northern Nigerian snacks living in Lagos, getting authentic kilishi once meant relying on friends or relatives travelling from Abuja. Eight years ago, Kaothar Yusuf founded The Kili",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 9,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "c9e857731e23",
+      "title": "How a Nigerian Technology Company Is Redefining Call Centres Experience with AI",
+      "url": "https://nairametrics.com/2026/12/17/how-a-nigerian-technology-company-is-redefining-call-centres-experience-with-ai/",
+      "summary": "Imagine calling your bank about a failed transaction and having the person answering your call already see the relevant transaction history, previous complaints and customer records before the convers",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 9,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria",
+        "ai"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "897226402873",
+      "title": "Nigerian Breweries Celebrates 80 Years of Growth, Partnership and Impact",
+      "url": "https://nairametrics.com/2026/12/17/nigerian-breweries-celebrates-80-years-of-growth-partnership-and-impact/",
+      "summary": "Nigerian Breweries Plc has marked 80 years of operations in Nigeria, celebrating its contribution to the country’s brewing industry, economic development and the livelihoods supported across its value",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 9,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "0c1a04ea12f9",
+      "title": "Nigerian stock market sheds N147.7 billion ending two-day rally",
+      "url": "https://nairametrics.com/2026/12/17/nigerian-stock-market-sheds-n147-7-billion-ending-two-day-rally/",
+      "summary": "The Nigerian stock market reversed its two-day rally on Thursday, December 17, 2026, shedding N147.71 billion in market value amid losses across consumer goods, industrial goods, insurance, and oil an",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 9,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "43312903f0fd",
+      "title": "How CBN’s new FX rules impact Nigerian businesses, fintechs and stablecoins — Fincra CCO",
+      "url": "https://nairametrics.com/2026/12/17/how-cbns-new-fx-rules-impact-nigerian-businesses-fintechs-and-stablecoins-fincra-cco/",
+      "summary": "In this interview with Nairametrics, Emmanuel Babalola, Chief Commercial Officer of Fincra, dissected the possible impacts of the new policy.\nThe post How CBN’s new FX rules impact Nigerian businesses",
+      "source": "Nairametrics",
+      "angle": "Nigerian ecosystem pulse — relevant for enterprise consulting and PORA positioning.",
+      "score": 7,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "26d81c6a50c8",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "source": "TechCrunch",
+      "angle": "Directly relevant to your Nigerian tech ecosystem work.",
+      "score": 7,
+      "date": "2026-12-18",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "8c3827075c75",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "summary": "The same model powering Muse's voice interactions is now available to developers.",
+      "source": "TechCrunch",
+      "angle": "Directly relevant to your Nigerian tech ecosystem work.",
+      "score": 7,
+      "date": "2026-12-18",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "1d421cc6f24c",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "source": "TechCrunch",
+      "angle": "Directly relevant to your Nigerian tech ecosystem work.",
+      "score": 7,
+      "date": "2026-12-18",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "899772c20e95",
+      "title": "Where the money went in African tech in 2026",
+      "url": "https://techcabal.com/2026/12/17/african-tech-funding-2026/",
+      "summary": "African tech startups raised more money in the first eleven months of 2026 than in the same period last year, but fewer companies raised it.",
+      "source": "TechCabal",
+      "angle": "Nigerian ecosystem pulse — relevant for enterprise consulting and PORA positioning.",
+      "score": 7,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "6674b7ddf830",
+      "title": "AXIAN Energy secures $50 million EAAIF facility for 430MW African solar projects",
+      "url": "https://nairametrics.com/2026/12/17/axian-energy-secures-50-million-eaaif-facility-for-430mw-african-solar-projects/",
+      "summary": "AXIAN Energy has secured an additional $50 million financing facility from the Emerging Africa & Asia Infrastructure Fund (EAAIF) to develop and acquire renewable energy assets across Africa, includin",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "2bfd89d5f451",
+      "title": "Appeal Court slams NERC, orders republication of 2019 consultancy tender for registered valuers",
+      "url": "https://nairametrics.com/2026/12/17/appeal-court-slams-nerc-orders-republication-of-2019-consultancy-tender-for-registered-valuers/",
+      "summary": "The Court of Appeal sitting in Abuja has ordered the Nigerian Electricity Regulatory Commission (NERC) to republish its 2019 Invitation for Pre-Qualification for Consultancies, Goods and Works in resp",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "313fe8c8115e",
+      "title": "At Moonshot, MTN CEO says home fibre could become 30% of revenue",
+      "url": "https://techcabal.com/2026/12/17/moonshot-future-of-commerce-stage/",
+      "summary": "Home fibre could one day bring in 30% of MTN Nigeria's revenue, the company's CEO, Karl Toriola, said at Moonshot.",
+      "source": "TechCabal",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "bd21635a3823",
+      "title": "At Moonshot, founders ask who owns Africa’s creative work",
+      "url": "https://techcabal.com/2026/12/17/moonshot-creative-economy-stage/",
+      "summary": "Dye Lab, the fashion brand known for its dyed agbadas, has made over $6 million in revenue since 2020, its founder, Rukky Ladoja, said at Moonshot.",
+      "source": "TechCabal",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "7461931ad8ff",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "summary": "Claude can also now live translate a conversation with another person",
+      "source": "TechCrunch",
+      "angle": "Feed into your PhD research or integrate into self-hosted AI infra.",
+      "score": 6,
+      "date": "2026-12-18",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "9726f990ffb0",
+      "title": "Court orders CBN to revise circular on ‘account blocking’, gives 14-day ultimatum",
+      "url": "https://nairametrics.com/2026/12/17/court-orders-cbn-to-revise-circular-on-account-blocking-gives-14-day-ultimatum/",
+      "summary": "The Federal High Court in Abuja has ordered the Central Bank of Nigeria (CBN) to issue a revised version of its 2015 Establishment of Industry Fraud Desks circular within 14 days of receiving the cour",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "20caf7af22cc",
+      "title": "EU fines TikTok €1.91 billion over addictive design targeting children",
+      "url": "https://nairametrics.com/2026/12/17/eu-fines-tiktok-e1-91-billion-over-addictive-design-targeting-children/",
+      "summary": "The European Union has fined TikTok €1.91 billion ($2 billion) over addictive design features on its platform, following an investigation that found the short-form video app encourages excessive usage",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "82121d5aadf4",
+      "title": "IsDB approves $100.55 million for Nigeria housing project targeting Abuja",
+      "url": "https://nairametrics.com/2026/12/17/isdb-approves-100-55-million-for-nigeria-housing-project-targeting-abuja/",
+      "summary": "The Islamic Development Bank (IsDB) has approved $100.55 million in financing for an affordable housing project in Nigeria, targeting the country's housing shortage, particularly in Abuja.\nThe post Is",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "05c8951b4a2e",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 6,
+      "date": "2026-12-18",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "cacb2e27cd43",
+      "title": "NCC denies imposing ₦3,750 IMEI fee on new phone buyers, says talks with dealers ongoing",
+      "url": "https://technext24.com/news/ncc-denies-imposing-imei-tax-new-phone-buyers/",
+      "summary": "The Nigerian Communications Commission (NCC) has distanced itself from claims made by phone dealers and importers about directly…",
+      "source": "Technext",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "bce9ee52a6d0",
+      "title": "Naira slides to N1,397.50/$ as December losses widen",
+      "url": "https://nairametrics.com/2026/12/18/naira-slides-to-n1397-50-as-december-losses-widen/",
+      "summary": "The naira depreciated against the US dollar at the Nigerian Foreign Exchange Market (NFEM) on Thursday, December 17, 2026, closing at N1,397.50/$ as its losses in December widened to N15.50.\nThe post ",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "6e426896d7b2",
+      "title": "NiMet signs five-year agreement with United Nigeria Airlines on weather forecast dissemination",
+      "url": "https://nairametrics.com/2026/12/17/nimet-signs-five-year-agreement-with-united-nigeria-airlines-on-weather-forecast-dissemination/",
+      "summary": "The Nigerian Meteorological Agency (NiMet) has signed a five-year agreement with United Nigeria Airlines (UNA) to expand the dissemination of weather forecasts and improve access to climate informatio",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "1dc5fce13cce",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "source": "TechCrunch",
+      "angle": "Feed into your PhD research or integrate into self-hosted AI infra.",
+      "score": 6,
+      "date": "2026-12-18",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "5e39bfaf8a47",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig int",
+      "source": "TechCrunch",
+      "angle": "Directly relevant to your Nigerian tech ecosystem work.",
+      "score": 6,
+      "date": "2026-12-18",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "86244a898c22",
+      "title": "The year in African tech told through 12 defining moments",
+      "url": "https://techcabal.com/2026/12/17/african-tech-12-defining-moments/",
+      "summary": "From collapse of Kenya's Koko Networks in January to Senegal's decision to reconsider taxes on mobile money transfers, here are 12 defining moments in African tech in 2026.",
+      "source": "TechCabal",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "fa1c45911ae0",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 6,
+      "date": "2026-12-18",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "db5e534b0242",
+      "title": "Vivo V80 FE: What to know about Vivo’s new smartphone",
+      "url": "https://techcabal.com/2026/12/17/vivo-v80-fe-price-release-date-specs/",
+      "summary": "Table of contents Is the Vivo V80 FE coming to Nigeria? Vivo V80 FE release date Vivo V80 FE price Detailed specs Vivo V80 FE vs Vivo V70 FE Where you can buy the Vivo V80 FE Vivo launched the Vivo V8",
+      "source": "TechCabal",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 6,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "03cf7478fdba",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "source": "TechCrunch",
+      "angle": "Directly relevant to your Nigerian tech ecosystem work.",
+      "score": 5,
+      "date": "2026-12-18",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "d22771fa9a8b",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 4,
+      "date": "2026-12-18",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "c9207462fd94",
+      "title": "2026 in focus: What can we learn from the 120 acquisitions in Africa’s tech ecosystem?",
+      "url": "https://techcabal.com/2026/12/17/africa-tech-acquistions-double/",
+      "summary": "So far this year, 2025’s acquisition count has doubled, with TechCabal Insights tracking 128 deals in the first 11 months of 2026.",
+      "source": "TechCabal",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 3,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "4a91a52679c4",
+      "title": "Appeal Court bars Abuja Council from collecting operational permits from AYM Shafa filling stations",
+      "url": "https://nairametrics.com/2026/12/17/appeal-court-bars-abuja-council-from-collecting-operational-permits-from-aym-shafa-filling-stations/",
+      "summary": "The Court of Appeal, Abuja Division, has perpetually restrained the Abuja Municipal Area Council (AMAC) from further issuing or serving demand notices on AYM Shafa Limited, an oil company, for operati",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 3,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "3e8949dd91eb",
+      "title": "FG converts Yabatech, Kaduna Polytechnic to universities, unveils amended Polytechnic Act",
+      "url": "https://nairametrics.com/2026/12/17/fg-converts-yabatech-kaduna-polytechnic-to-universities-unveils-amended-polytechnic-act/",
+      "summary": "The Federal Government has unveiled the Federal Polytechnics (Amendment) Act, 2026, empowering federal polytechnics to award Bachelor of Technology degrees and formally converting Yaba College of Tech",
+      "source": "Nairametrics",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 3,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "505d791fd316",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-18",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "838629cc7383",
+      "title": "MTN reveals its Iranian associate obtained US technology without Washington’s approval",
+      "url": "https://technext24.com/news/mtn-irancell-us-tech-without-approval/",
+      "summary": "MTN Group has revealed that its Iranian partner, Irancell, obtained US-controlled technology without permission from the US government.…",
+      "source": "Technext",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 3,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "f865bca53dfb",
+      "title": "Nigerians to pay up to ₦11,250 extra on new phones as NCC’s IMEI fee",
+      "url": "https://technext24.com/reviews/ncc-imei-fee-new-phones-nigeria/",
+      "summary": "The Nigerian Communications Commission (NCC) has quietly directed phone dealers and importers to collect device registration charges of…",
+      "source": "Technext",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 3,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "a48b05a996b2",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-18",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "b6f800ba5393",
+      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+      "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+      "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-18",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "24d86b56b5f1",
+      "title": "Send, spend, save and connect: Pesa introduces its new product ecosystem",
+      "url": "https://technext24.com/fintech/send-spend-save-connect-pesa-product-ecosystem/",
+      "summary": "For many Nigerians living abroad, sending money home is only one part of a financial life stretching across…",
+      "source": "Technext",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 3,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "360c590996e5",
+      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+      "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
+      "source": "TechCrunch",
+      "angle": "Keep an eye on this for your automation or teaching stack.",
+      "score": 3,
+      "date": "2026-12-18",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "30999d0c9c53",
+      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+      "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+      "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
+      "source": "TechCrunch",
+      "angle": "Directly relevant to your Nigerian tech ecosystem work.",
+      "score": 1,
+      "date": "2026-12-18",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "9cd1f6a00817",
+      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+      "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+      "source": "TechCrunch",
+      "angle": "Directly relevant to your Nigerian tech ecosystem work.",
+      "score": 1,
+      "date": "2026-12-18",
+      "tags": [
+        "tech"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "c68467e46857",
+      "title": "The Limit of Meta’s New limits",
+      "url": "https://technext24.com/newsletters/the-limit-of-metas-new-limits/",
+      "summary": "",
+      "source": "Technext",
+      "angle": "Track Nigerian tech landscape — informs your data transformation across 7 subsidiaries.",
+      "score": 1,
+      "date": "2026-12-18",
+      "tags": [
+        "nigeria"
+      ],
+      "duplicate_of": null
     }
   ],
   "deadlines": [
-    {
-      "title": "The Tor Community Fellowship 2027 for human rights defenders, journalists, technologists, and researchers (500 USD monthly stipend)",
-      "date": "2026-12-17",
-      "first_seen": "2026-11-24",
-      "source": "Opps4Africans",
-      "url": "https://www.opportunitiesforafricans.com/the-tor-community-fellowship-2027/",
-      "article_id": "a0fea3b0f06d"
-    },
-    {
-      "title": "The GSMA Innovation Fund for AI-Enabled Financial Health 2026 – Grant Funding and Venture-Building Support for AI Startups.",
-      "date": "2026-12-17",
-      "first_seen": "2026-11-25",
-      "source": "Opps4Africans",
-      "url": "https://www.opportunitiesforafricans.com/the-gsma-innovation-fund-for-ai-enabled-financial-health-2026/",
-      "article_id": "eb442876bfea"
-    },
-    {
-      "title": "WIPO Young Experts Program 2027/2028 for emerging Intellectual Property leaders (Funded to Geneva, Switzerland, plus a 5,000 CHF monthly stipend)",
-      "date": "2026-12-17",
-      "first_seen": "2026-12-07",
-      "source": "Opps4Africans",
-      "url": "https://www.opportunitiesforafricans.com/wipo-young-experts-program-2027-2028/",
-      "article_id": "17ce7e02703f"
-    },
     {
       "title": "The Allianz x Social Shifters MoveNow Social Innovation Challenge 2026 for youth-led solutions ($USD90,000 in funding)",
       "date": "2026-12-18",
